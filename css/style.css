@@ -1,0 +1,36 @@
+@import url("https://fonts.googleapis.com/css?family=Lora:400,700|Roboto:300,400,500,700,900");
+
+@import url("components/container.css");
+@import url("components/avatar.css");
+@import url("components/button.css");
+@import url("components/banner.css");
+@import url("components/card.css");
+
+
+
+
+h1, h2 {
+  margin: auto;
+}
+
+p {
+  line-height: 1.6;
+  color: #666;
+}
+
+
+.container {
+  width: 90%;
+  max-width: 800px;
+  margin: 40px auto;
+  text-align: center;
+}
+
+
+
+h2 {
+  text-align: center;
+  margin-top: 40px;
+  font-family: 'Courier', monospace;
+}
+
